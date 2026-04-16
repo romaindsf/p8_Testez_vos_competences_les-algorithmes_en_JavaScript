@@ -1,2 +1,7 @@
 .idea
 node_modules
+
+# Fichiers de contexte Claude (ne pas publier)
+.claude/
+CLAUDE.md
+*/instructions.md
