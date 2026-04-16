@@ -18,3 +18,7 @@ import './commands'
 
 // Alternatively you can use CommonJS syntax:
 // require('./commands')
+
+// Ignore uncaught exceptions from the browser (e.g. Chrome autofill/password manager
+// trying to access the document of a parent frame — known issue with Cypress + Chrome).
+Cypress.on('uncaught:exception', () => false)
